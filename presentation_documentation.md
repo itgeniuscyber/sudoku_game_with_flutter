@@ -167,7 +167,6 @@ To generate new puzzles of varying difficulty, the game uses a two-step randomiz
     ```
 
 ---
-
 ### **4. Conclusion**
 
 This Sudoku project successfully demonstrates the application of core computer science principles in a practical application. By leveraging a `Map` for the game board, implementing a `Stack` for state management, and building upon foundational algorithms like **backtracking**, we have created a robust and feature-rich game that meets the specified academic requirements.
